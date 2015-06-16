@@ -1,1 +1,5 @@
-Welcome to the intel-iot-robotino wiki!
+## Robotino Setup
+
+* [First Steps](first-steps)
+
+* [Communication JSON-Messages](json-messages)
